@@ -1,0 +1,174 @@
+.u-profile-page {
+  padding: 20px 0 48px;
+}
+
+.u-profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 920px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 8px 30px rgba(16, 24, 40, 0.06);
+}
+
+.u-section-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #23262f;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.5rem;
+}
+
+.u-row {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.u-field {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 200px;
+}
+
+.u-field label {
+  font-weight: 600;
+  color: var(--muted, #6c757d);
+  margin-bottom: 8px;
+}
+
+.u-field input,
+.u-field select {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  background: #fafafa;
+  width: 100%;
+  font-size: 1rem;
+}
+
+.u-field input:focus,
+.u-field select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.u-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+}
+
+.u-list li {
+  background: #f9f9f9;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.u-add-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.u-add-form .u-field {
+  flex: 1 1 200px;
+}
+
+.u-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.u-btn {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.u-btn.u-primary {
+  background-color: #007bff;
+  color: white;
+}
+
+.u-btn.u-primary:hover {
+  background-color: #0056b3;
+}
+
+.u-btn.u-secondary {
+  background-color: #6c757d;
+  color: white;
+}
+
+.u-btn.u-secondary:hover {
+  background-color: #5a6268;
+}
+
+.u-notification {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  padding: 1rem;
+  border-radius: 4px;
+  color: white;
+  z-index: 1000;
+  animation: u-slideIn 0.3s ease-out;
+}
+
+@keyframes u-slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.u-notification.success {
+  background-color: #28a745;
+}
+
+.u-notification.error {
+  background-color: #dc3545;
+}
+
+.u-notification.info {
+  background-color: #17a2b8;
+}
+
+@media (max-width: 880px) {
+  .u-row {
+    flex-direction: column;
+  }
+
+  .u-add-form {
+    flex-direction: column;
+  }
+
+  .u-actions {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .u-btn {
+    width: 100%;
+  }
+}
